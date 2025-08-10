@@ -9,7 +9,6 @@ std::string Human::getName() const {
 
 Move* Human::makeMove() {
     std::string moveName;
-    std::cout << "Enter Move: ";
     std::cin >> moveName;
     
     // usiing factory to create move

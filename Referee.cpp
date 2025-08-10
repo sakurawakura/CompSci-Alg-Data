@@ -22,8 +22,6 @@ Player* Referee::refGame(Player* player1, Player* player2) {
         return winner;
     }
     
-    std::cout << player1->getName() << " plays " << move1->getName() << std::endl;
-    std::cout << player2->getName() << " plays " << move2->getName() << std::endl;
 
     // compare logic
     Result result = move1->compare(*move2);

@@ -18,10 +18,12 @@ std::string Computer::getName() const {
 }
 
 Move* Computer::makeMove() {
-    // it gerneates a random move form the index
-    int moveIndex = rand() % availableMoves.size();
-    std::string chosenMove = availableMoves[moveIndex];
+    // // it gerneates a random move form the index
+    // int moveIndex = rand() % availableMoves.size();
+    // std::string chosenMove = availableMoves[moveIndex];
     
-    // using factoryu to create picked move
-    return MoveFactory::createMove(chosenMove);
+    // // using factoryu to create picked move
+    // return MoveFactory::createMove(chosenMove);
+
+    return MoveFactory::createMove("Rock"); 
 }
